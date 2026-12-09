@@ -2,3 +2,10 @@
 venv
 .idea
 __pycahce__
+*.py[cod]
+*$py.class
+venv/
+.idea/
+.vscode/
+.DS_Store
+.env
